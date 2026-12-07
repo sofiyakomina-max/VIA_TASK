@@ -2,7 +2,7 @@
 
 Группа: 10 - И - 7
 
-Электронная почта: komina.sofiya@gmail.com
+Электронная почта: sofiya.komina@gmail.com
 
 Tg: @bunfiyn
 
